@@ -1,10 +1,3 @@
-
- 📊 Customer Satisfaction Analytics Dashboard
-
-A **data-driven analytics and machine learning dashboard** built using **Python and Streamlit** to analyze customer support tickets, identify satisfaction patterns, and predict customer satisfaction using ML.
-
----
-
 ## 🔍 Project Overview
 
 This project focuses on **understanding customer satisfaction** by analyzing support ticket data across multiple dimensions such as response time, ticket priority, support channel, customer demographics,
