@@ -16,7 +16,7 @@ The dashboard provides:
 * Analyze customer satisfaction trends and patterns
 * Measure support performance using response time and ticket metrics
 * Identify high-risk dissatisfaction areas
-* Predict high customer satisfaction using machine learning
+* Test whether high customer satisfaction can be predicted with machine learning
 * Deliver insights through an interactive dashboard
 
 ---
@@ -131,12 +131,11 @@ The data preprocessing notebook performs:
 
 ---
 
-## 📈 Key ML Insights
+## 📈 Model Limitations
 
-* Response time is the **strongest predictor** of satisfaction
-* Customer demographics influence satisfaction behavior
-* Ticket priority impacts both response speed and satisfaction
-* Model provides reliable trend-level predictions
+* Response time, age and ticket priority show little to no ability to predict satisfaction in this dataset
+* Response time has almost no correlation with the rating
+* The model is a learning exercise and should not be used for decisions
 
 ---
 
